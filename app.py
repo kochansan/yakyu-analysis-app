@@ -4,7 +4,7 @@ from datetime import datetime
 import pandas as pd
 import streamlit as st
 
-st.set_page_config(page_title="大学野球 打者分析アプリ", layout="wide")
+st.set_page_config(page_title="野球 打者分析アプリ", layout="wide")
 
 DATA_DIR = "data"
 DATA_FILE = os.path.join(DATA_DIR, "batting_data.csv")
@@ -353,7 +353,7 @@ def make_ratio_table(series: pd.Series, value_name: str):
 def main():
     ensure_data_file()
 
-    st.title("大学野球 打者分析アプリ")
+    st.title("野球 打者分析アプリ")
     st.caption("打者の傾向を把握")
 
     tab1, tab2 = st.tabs(["入力", "分析"])
